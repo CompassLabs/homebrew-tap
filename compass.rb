@@ -5,20 +5,20 @@
 class Compass < Formula
   desc "Compass API: Compass Labs DeFi API"
   homepage "https://github.com/CompassLabs/cli"
-  version "0.1.86"
+  version "0.1.87"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/CompassLabs/cli/releases/download/v0.1.86/compass_Darwin_x86_64.tar.gz"
-      sha256 "922133965aa0b8ef164cf6b478bd19e056f291c3b14c7e496c6bed41708283fe"
+      url "https://github.com/CompassLabs/cli/releases/download/v0.1.87/compass_Darwin_x86_64.tar.gz"
+      sha256 "cd4419aaffa4f4b2cbd7572e46cdfa6fbe22b566c98b70a474fdd4713b888298"
 
       define_method(:install) do
         bin.install "compass"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/CompassLabs/cli/releases/download/v0.1.86/compass_Darwin_arm64.tar.gz"
-      sha256 "1eddcd96e44bdd472a862bd1c635629a2e6d83403a87240e9477049b89d5e8fe"
+      url "https://github.com/CompassLabs/cli/releases/download/v0.1.87/compass_Darwin_arm64.tar.gz"
+      sha256 "d42c04b514a70514fb5b29e1c12fddabbfbec49c6a89cc4eb09cd0355ddd9e2d"
 
       define_method(:install) do
         bin.install "compass"
@@ -28,15 +28,15 @@ class Compass < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CompassLabs/cli/releases/download/v0.1.86/compass_Linux_x86_64.tar.gz"
-      sha256 "6b2335485dd7cd0fe11245450a1544035a6565890cc3eb44aa6b2889d5a4d15b"
+      url "https://github.com/CompassLabs/cli/releases/download/v0.1.87/compass_Linux_x86_64.tar.gz"
+      sha256 "922d9006f66bb8a7be6da4b49ace2e6832c4c7acb96b51c1b98cd78f03e82ef5"
       define_method(:install) do
         bin.install "compass"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CompassLabs/cli/releases/download/v0.1.86/compass_Linux_arm64.tar.gz"
-      sha256 "a03e807d64168caeb48461e15340d01fd70df5acb817fae3a5450caa7cca1914"
+      url "https://github.com/CompassLabs/cli/releases/download/v0.1.87/compass_Linux_arm64.tar.gz"
+      sha256 "751d6f4c57c3bd2492df0b9bb952d71524f25f17cb739ad0d84f5ce2e5f5a292"
       define_method(:install) do
         bin.install "compass"
       end
